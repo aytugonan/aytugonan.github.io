@@ -14,7 +14,7 @@ author_profile: true
 
 - Onan, A., Bulut, V., & Ezgi, A. (2027). Counterfactual Diffusion and Geometry-Aware Prototype Transport for Class-Imbalanced Dermoscopic Image Classification, Neurocomputing.
 - Erdogan, H., Turan, N., & Onan, A. (2027). Structural Entropy Minimization for Code Authorship and Provenance Analysis Across Programming Paradigms, Information and Software Technology.
-- Egin, F., & Onan, A. (2027). KNoT-ViS: Knowledge-Anchored Hierarchical Narrative Graph Learning for Multimodal Video Summarization, Expert Systems with Applications.
+- Eğin, F., & Onan, A. (2027). KNoT-ViS: Knowledge-Anchored Hierarchical Narrative Graph Learning for Multimodal Video Summarization, Expert Systems with Applications.
 - Balbal, K.F., & Onan, A. (2026). CalibFair-Judge: A Bias-Aware and Calibrated LLM-as-a-Judge Framework for Reliable Fairness-Sensitive Response Evaluation, IEEE Access.
 - Nasution, A.H., Onan, A., Eğin, F., Lhaksmana, K.M., & Dewi, D.A. (2026). DeCoT: Reliability-aware decomposition-consistent representation learning for robust multilingual language modeling. Journal of King Saud University – Computer and Information Sciences.
 - Mercan, O.B., Turhan, N., & Onan, A. (2026). Enhancing Biomedical Multi-Label Text Classification via Topic-Based Text Representation. CMC- Computers, Materials & Continua.
@@ -32,7 +32,7 @@ author_profile: true
 - Onan, A., Nasution, A.H., & Celikten, T. (2026). When does instruction tuning work in biomedical nlp? A structural, task-aware, and safety-critical evaluation of large language models. IEEE Access.
 - Şenyayla, B., & Onan, A. (2026). HalluBench: A Multi-LLM Benchmark for Hallucination Evaluation and Reliability Analysis. CMC- Computers, Materials & Continua.
 - Durak, H.Y., & Onan, A. (2026). A Multidimensional Comparative Analysis of Human Expert vs. AI-Driven Feedback Approaches on Learner-Centered Collaborative Groups, Interactive Learning Environments. 
-- Durak, H. Y., Egin, F., & Onan, A. (2026). Enhancing Text Summarization with AI: A Multi-Agent System and Human Comparison in Educational Contexts. Thinking Skills and Creativity, 101944.
+- Durak, H. Y., Eğin, F., & Onan, A. (2026). Enhancing Text Summarization with AI: A Multi-Agent System and Human Comparison in Educational Contexts. Thinking Skills and Creativity, 101944.
 - Onan, A., Nasution, A.H., Celikten, T., & Cetin, P. (2026). Comparing ChatGPT, Gemini, and Emerging LLMs in Low-Resource Educational Settings: Reasoning Quality, Consistency, and Explainability. IEEE Access.
 - Ozger, F., Onan, A., Turhan, N., & Ozger, Z.O. (2026). Interpretable Structural Modeling of MR Images Using q-Bezier Curves: A Geometry-Aware Paradigm Beyond Deep Learning. Information Sciences.
 - Ezgi, A., & Onan, A. (2026). Task-Structured Curriculum Learning for Multi-Task Distillation: Enhancing Step-by-Step Knowledge Transfer in Language Models. CMC- Computers, Materials & Continua.
@@ -102,7 +102,7 @@ author_profile: true
 ## Other International Journal Papers
 
 - Monika, W., Nasution, A.H., Onan, A., Murakami, Y., & Dewi, D.A. (2026). Controlled Thematic Prompting for Indonesian Quran QA Dataset Construction with Matched Cross-Generator LLM Validation. Natural Language Processing Journal.
-- Egin, F., Durak, A., & Onan, A.(2026). Evaluating LLM-Generated Questions Across Zero-shot, One-shot, and Few-shot Prompting Strategies and Different Parameter Sizes. Quality & Quantity. 
+- Eğin, F., Durak, A., & Onan, A.(2026). Evaluating LLM-Generated Questions Across Zero-shot, One-shot, and Few-shot Prompting Strategies and Different Parameter Sizes. Quality & Quantity. 
 - Hanafiah, A., Monika, W., Nasution, A. H., Onan, A., Murakami, Y., & Nasution, H. O. (2026). Zero-Shot Multimodal Sentiment Analysis Using LVLMs as a Triage Signal for Video Platform Moderation. Digital, 6(2), 40.
 - Shalawati, S., Nasution, A.H., Monika, W., Derin, T., Onan, A., & Murakami (2026). Beyond BLEU: GPT-5, Human Judgment, and Classroom Validation for Multidimensional Machine Translation Evaluation. Digital.
 - Çelikten, T., & Onan, A. (2025).  Exploring Graph-Based Techniques in Text Data Processing: A Comprehensive Survey of NLP Advancements. ICCK Transactions on Emergint Topics in Artificial Intelligence.
@@ -122,7 +122,7 @@ author_profile: true
 
 ## Book Chapters
 
-- Egin, F., Onan, A., Yildiz-Durak, H. (2025). Evaluation of Large Language Models in Annotating Metaphorical Sentences. In Optimization and Data Science in Industrial Engineering: Second International Conference, ODSIE 2024, Istanbul, Turkey, November 7–8, 2024, Proceedings (p. 3). Springer Nature.
+- Eğin, F., Onan, A., Yildiz-Durak, H. (2025). Evaluation of Large Language Models in Annotating Metaphorical Sentences. In Optimization and Data Science in Industrial Engineering: Second International Conference, ODSIE 2024, Istanbul, Turkey, November 7–8, 2024, Proceedings (p. 3). Springer Nature.
 - Onan, A. (2024). Yapay zeka, büyük dil modelleri ve istem mühendisliği. Yapay Zeka Okuryazarlığı, Nobel.
 - Onan, A. (2023). Leveraging synonyms and antonyms for data augmentation in sarcasm identification. Artificial Intelligence Application in Networks and Systems. Springer, Cham.
 - Çelikten, A., Onan, A., & Bulut, H. (2023, May). Investigation of Biomedical Named Entity Recognition Methods. In 4th International Conference on Artificial Intelligence and Applied Mathematics in Engineering: ICAIAME 2022 (pp. 218-229). Cham: Springer International Publishing.
