@@ -8,8 +8,6 @@ redirect_from:
   - /about.html
 ---
 
-# About me
-
 **Dr. Aytuğ Onan** is a **Full Professor of Computer Science** at the **Department of Computer Engineering, İzmir Institute of Technology (IZTECH), Türkiye**. He received his **B.Sc. degree in Computer Engineering** from Izmir University of Economics in 2010, and his **M.Sc. (2013)** and **Ph.D. (2016)** degrees in Computer Engineering from Ege University.
 
 Since **September 2025**, he has been serving as a Full Professor at IZTECH. His research focuses on **Machine Learning, Natural Language Processing (NLP), Computational Linguistics, and Generative Artificial Intelligence**. He has published numerous research papers in leading international journals and serves as an Associate Editor or Reviewer for several high-impact journals, including *Machine Learning with Applications*, *Discover Computing*, and the *International Journal of Computational Intelligence Systems*.
